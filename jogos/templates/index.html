@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Mini Catálogo</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<a href="/cadastro">
+  <button>Cadastrar Jogo</button>
+</a>
+
+<div class="catalogo">
+
+{% for jogo in jogos %}
+
+<div class="card">
+
+<img src="{{ jogo.imagem }}" alt="{{ jogo.titulo }}">
+
+<div class="overlay">
+
+<h2>{{ jogo.titulo }}</h2>
+<p>{{ jogo.categoria }}</p>
+
+<a href="{{ url_for('ver_jogo', jogo_id=jogo.id)}}">
+<button>▶ Comprar</button>
+</a>
+
+<a href="/remover/{{ jogo.id }}">
+<button>Remover</button>
+</a>
+
+</div>
+
+</div>
+
+{% endfor %}
+
+</div>
+
+</body>
+</html>

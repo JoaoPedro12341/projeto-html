@@ -1,0 +1,44 @@
+[
+    {
+        "id": 1,
+        "titulo": "The Legend of Zelda: Breath of the Wild",
+        "categoria": "Aventura",
+        "imagem": "https://upload.wikimedia.org/wikipedia/pt/0/0f/Legend_of_Zelda_Breath_of_the_Wild_capa.png"
+    },
+    {
+        "id": 2,
+        "titulo": "Super Mario Odyssey",
+        "categoria": "Plataforma",
+        "imagem": "https://upload.wikimedia.org/wikipedia/en/8/8d/Super_Mario_Odyssey.jpg"
+    },
+    {
+        "id": 3,
+        "titulo": "The Witcher 3: Wild Hunt",
+        "categoria": "RPG",
+        "imagem": "https://upload.wikimedia.org/wikipedia/en/0/0c/Witcher_3_cover_art.jpg"
+    },
+    {
+        "id": 4,
+        "titulo": "Minecraft",
+        "categoria": "Sandbox",
+        "imagem": "https://upload.wikimedia.org/wikipedia/pt/9/9c/Minecraft_capa.png"
+    },
+    {
+        "id": 5,
+        "titulo": "Fortnite",
+        "categoria": "Battle Royale",
+        "imagem": "https://http2.mlstatic.com/D_NQ_NP_628622-MLA51865757123_102022-O.webp"
+    },
+    {
+        "id": 6,
+        "titulo": "Pokemon Ondas",
+        "categoria": "RPG",
+        "imagem": "https://assets.nintendo.com/image/upload/ar_16:9,c_lpad,w_1240/b_white/f_auto/q_auto/store/software/switch2/70010000122028/a62b691c760fcc51b2940f6fcbc4c058270a2a21737098b32073c978e6581f20"
+    },
+    {
+        "id": 7,
+        "titulo": "Super Mario World",
+        "categoria": "Aventura",
+        "imagem": "https://www.nintendo.com/eu/media/images/10_share_images/games_15/super_nintendo_5/H2x1_SNES_SuperMarioWorld_image1600w.jpg"
+    }
+]
